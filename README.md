@@ -1,1 +1,0 @@
-# firamokodongan062-cloud.github.io
